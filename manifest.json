@@ -1,19 +1,19 @@
 {
-  "generated": "2026-09-16",
+  "generated": "2026-12-12",
   "apps": {
     "osce-countdown": {
       "privacy-policy": {
-        "version": "1.1.0",
-        "effective": "16 September 2026",
+        "version": "1.2.0",
+        "effective": "12 December 2026",
         "file": "osce-countdown/privacy-policy.md",
-        "sha256": "74af76345cc53081a759e944ac20160b08e9f53f1db3abf6688ca0af36f6da0a",
+        "sha256": "88be15716b0dfcf290cacdbb290d5c4c9d016f12b8bffec878ed92dc079c19fc",
         "canonicalUrl": "https://delta60.com/apps/osce-countdown/privacy-policy"
       },
       "terms-of-service": {
-        "version": "1.1.0",
-        "effective": "16 September 2026",
+        "version": "1.2.0",
+        "effective": "12 December 2026",
         "file": "osce-countdown/terms-of-service.md",
-        "sha256": "b289837280e48b5d346bc5250052de9aad9bffe3d24a3a31f688fc353a54b362",
+        "sha256": "1435cf7e8ba85a79f340f1509a73bdf656df923f9a041c5eca95115f60064449",
         "canonicalUrl": "https://delta60.com/apps/osce-countdown/terms-of-service"
       }
     },
