@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-18",
   "apps": {
     "osce-countdown": {
       "privacy-policy": {
@@ -19,10 +19,10 @@
     },
     "learning-log": {
       "privacy-policy": {
-        "version": "2.0",
-        "effective": "11 September 2026",
+        "version": "2.1",
+        "effective": "18 December 2026",
         "file": "learning-log/privacy-policy.md",
-        "sha256": "7663b989f08d710f80dee73ae5c6fe8613e9ce54bd8d3fd88d4e99dc200fba69",
+        "sha256": "efec5d32f8e1a6a16b4bbc5085f68acc3162fadf65f69906f10adc5d07c43c4f",
         "canonicalUrl": "https://delta60.com/apps/learning-log/privacy-policy"
       },
       "terms-of-service": {

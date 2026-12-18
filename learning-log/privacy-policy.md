@@ -1,4 +1,4 @@
-Learning Log is a mobile application and browser extension created and operated by Delta 60 Ltd (“we”, “us”). This policy explains how we collect, use, and protect your personal data when you use the Learning Log app or browser extension, when you visit our website at learninglog.app, and when you contact us through our company website at delta60.com.
+Learning Log is a mobile application created and operated by Delta 60 Ltd (“we”, “us”). This policy explains how we collect, use, and protect your personal data when you use the Learning Log app, when you visit our website at learninglog.app, and when you contact us through our company website at delta60.com.
 
 ## 1. Who we are
 
@@ -17,6 +17,10 @@ Your email address, name, professional title, occupation, professional registrat
 For security and fraud-prevention purposes, where you provide a professional registration body and registration number, we may electronically check the registration details against that body's public register to confirm the registration is valid.
 
 If we are unable to confirm a registration number, or if we identify it as invalid or being used in a way that suggests fraud or abuse, we may restrict access to the app. These checks involve human review and are not based solely on automated processing.
+
+### Two-factor authentication
+
+Two-factor authentication is optional. If you turn it on, we store the set-up key that links your account to your authenticator app, and your backup codes in a scrambled (hashed) form that we cannot read back. We also keep a short record of attempts to use a backup code, so we can limit repeated guesses, and we note in our security log when a backup code is used or when there are too many wrong attempts. We email you when two-factor authentication is turned on or off, when new backup codes are created, and when a backup code is used.
 
 ### Learning content you create
 
@@ -48,7 +52,7 @@ When you tap a QR or barcode scan button (for example, to add an article, ISBN, 
 
 ### Marketing preferences
 
-Your consent choices for email newsletters about Learning Log and, separately, other products from Delta 60 Ltd.
+The app does not ask you to join a mailing list. If you joined one of our mailing lists in the past, we keep your email address and your consent choices for newsletters about Learning Log and, separately, other products from Delta 60 Ltd.
 
 ### Push notifications
 
@@ -90,19 +94,19 @@ If you flag a news article from the news feed, we record the article's URL and t
 
 The AI providers we use require us to run safety controls on text we send to their models. To meet this requirement, we run automated moderation checks on AI inputs before they reach the model. If a check identifies text as potentially harmful or abusive, we may record the relevant submitted text or text excerpt, the categories matched, technical metadata, and your account identifier in a security log pending human review. If the moderation check is temporarily unavailable and we cannot complete it, we may record the relevant submitted text or text excerpt, technical metadata, and your account identifier so that content which bypassed the check remains reviewable. We do not routinely review AI content unless it has been flagged by our moderation systems, has been the subject of a user-submitted content report, is needed for security, abuse prevention, or legal compliance, or you have asked us to look at specific content as part of a support request.
 
-Our browser extension uses your Learning Log account and the same data described above. When you click the extension button, it reads the address and title of the active tab so you can save the page as a favourite or start a reading log from it. It stores your sign-in session locally in your browser; favourites you save through the extension are stored in your Learning Log account, the same as favourites saved in the app. We do not collect anything from the extension beyond what is listed above; in particular, we do not collect browsing history beyond the webpages you explicitly choose to save or process through the extension.
+### Website icons for favourites
 
-To show the small site icon next to each saved favourite, the extension loads that icon from DuckDuckGo's favicon service (icons.duckduckgo.com). This sends the website's domain to DuckDuckGo, along with your device's IP address (as with any web request). It does not send your name, email, or account identifier. DuckDuckGo is not one of our processors and we have no data-processing agreement with it (none is required); it receives the request as an independent service and states that the service is anonymous and does not build a browsing history. See DuckDuckGo's How DuckDuckGo Keeps Favicons Anonymous page for details.
+To show the small site icon next to each saved favourite, the app loads that icon from DuckDuckGo's favicon service (icons.duckduckgo.com). This sends the website's domain to DuckDuckGo, along with your device's IP address (as with any web request). It does not send your name, email, or account identifier. DuckDuckGo is not one of our processors and we have no data-processing agreement with it (none is required); it receives the request as an independent service and states that the service is anonymous and does not build a browsing history. See DuckDuckGo's How DuckDuckGo Keeps Favicons Anonymous page for details.
 
 ## 3. How we use your information
 
-- To provide the app, browser extension, website, and your account.
+- To provide the app, website, and your account.
 
 - To store and manage your learning logs, event logs, favourites, generated outputs, and appraisal exports.
 
-- To process voice entries through our AI transcription and structuring services.
+- To tidy up and structure the text of your voice entries using AI services.
 
-- To send transactional emails (account, password, email change, deletion, and operational emails).
+- To send transactional emails (account, password, email change, two-factor authentication, deletion, and operational emails).
 
 - To send marketing emails only if you have consented to the relevant mailing list.
 
@@ -126,7 +130,7 @@ We process your personal data on the following lawful bases.
 
 **Contract (Article 6(1)(b) UK GDPR):** Creating a Learning Log account forms a contract between you and us to deliver the service. We process your account details, learning content, generated outputs, voice transcripts, and AI-assisted text actions on this basis because the app would not work without them.
 
-**Consent (Article 6(1)(a) UK GDPR):** We rely on consent for marketing emails and optional beta tester contact where applicable. You can withdraw marketing consent at any time in the app, through unsubscribe links, or by emailing us. Device permissions such as microphone, camera, location, and notifications are also under your control through the app and your device settings; turning them off stops the relevant feature from using that permission.
+**Consent (Article 6(1)(a) UK GDPR):** We rely on consent for marketing emails and optional beta tester contact where applicable. You can withdraw marketing consent at any time through the unsubscribe link in any marketing email or by emailing us. Device permissions such as microphone, camera, location, and notifications are also under your control through the app and your device settings; turning them off stops the relevant feature from using that permission.
 
 **Legitimate interests (Article 6(1)(f) UK GDPR):** We rely on this for activities where we have a justified business reason that does not override your rights. This includes keeping the app secure, running automated safety checks on AI inputs, diagnosing crashes and AI failures, investigating bug reports and support requests, preventing fraud and abuse, managing rate limits, improving our products using aggregated or minimised data, and keeping limited audit records. Our legitimate interests for these activities include verifying that users hold the professional registration they claim, enforcing our Terms of Service (including the one-account-per-person limit), and preventing abuse of the service. You can object to processing based on legitimate interests.
 
@@ -144,7 +148,9 @@ We use the following processors and service providers to run the service. They p
 
 - **OpenRouter:** a routing service that forwards text-AI requests to underlying model providers (currently Google models). Used for text refinement, title generation, voice-entry structuring, and inline dictation cleanup.
 
-- **Mailgun:** sending transactional, support, beta interest, and marketing emails on our behalf.
+- **Amazon Web Services:** sending account, security, and other transactional emails on our behalf, using its London (UK) region. Amazon Web Services also tells us if an email to you could not be delivered or was marked as spam.
+
+- **Mailgun:** holding our mailing lists, and sending support, beta interest, and marketing emails on our behalf. Mailgun may also send transactional emails while we move them to Amazon Web Services, or if that service is unavailable.
 
 - **Apple and Google:** app distribution, sign-in where selected, and the on-device speech recognition built into your operating system.
 
@@ -162,7 +168,7 @@ Where available, we configure AI providers not to use submitted content for trai
 
 We do not sell your personal information. We do not disclose learning content to advertisers or data brokers.
 
-**Legal and regulatory disclosure:** We may also disclose personal information where we are required to do so by law, by court order, or by a regulator with legal authority to compel disclosure, and where we reasonably believe disclosure is necessary to comply with a legal obligation, to protect our rights or property, to investigate suspected fraud or abuse, or to prevent serious harm.
+**Legal and regulatory disclosure:** We may also disclose personal information where we are required to do so by law, by court order, or by a regulator with legal authority to compel disclosure, or where we reasonably believe disclosure is necessary to comply with a legal obligation, to protect our rights or property, to investigate suspected fraud or abuse, or to prevent serious harm.
 
 ## 6. Reporting AI-generated and other content
 
@@ -193,6 +199,8 @@ Some of our processors (notably our AI providers and our website host) are based
 - **Generated outputs (PDFs):** kept for up to 24 months from the date they were created, then deleted automatically. This applies whether your account is active or not.
 
 - **Favourites:** kept while your account is active. Deleted when you delete your account.
+
+- **Two-factor authentication:** your set-up key is kept until two-factor authentication is turned off or you delete your account. Your scrambled backup codes are kept until you create new ones, turn two-factor authentication off in Settings, or delete your account. Records of attempts to use a backup code are deleted after about 7 days. Related security log entries are kept for up to 24 months.
 
 - **Voice recordings:** never leave your device and are never received by us.
 
